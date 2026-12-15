@@ -44,6 +44,9 @@
   <a href="https://github.com/Gabino-RG/Admin_BD_SQL">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gabino-RG&repo=Admin_BD_SQL&theme=tokyonight&show_icons=true&v=1" alt="Admin_BD_SQL Repo"/>
   </a>
+    <a href="https://github.com/Gabino-RG/ec2-orchestrator">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gabino-RG&repo=Aec2-orchestrator&theme=tokyonight&show_icons=true&v=1" alt="ec2-orchestrator Repo"/>
+  </a>
 </div>
 ---
 
